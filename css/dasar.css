@@ -1,0 +1,48 @@
+/* Dasar bersama: huruf, warna, tombol */
+@font-face{font-family:"Gabarito";src:url(../assets/font/gabarito-latin-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url(../assets/font/instrument-sans-latin-wght-normal.woff2) format("woff2");font-weight:400 700;font-display:swap}
+
+:root{
+  color-scheme:light;
+  /* Palet pohon: tajuk, daun, lumut, kulit batang, dan kayu */
+  --tinta:#17331f;        /* hijau hutan: teks dan bidang gelap */
+  --tinta-2:#214427;
+  --tinta-3:#2b5a36;      /* sorot tombol gelap */
+  --redup:#50634f;        /* teks pendukung di atas putih */
+  --dinding:#c7d1b6;      /* dinding ruang pamer */
+  --daun:#9dbb78;         /* bidang pesanan khusus */
+  --kayu:#e4c79a;         /* bidang perawatan */
+  --kulit:#6b3f1d;        /* tulisan logo di atas dasar terang */
+  --madu:#eba94b;         /* tombol utama */
+  --bata:#a03f1c;         /* penegasan kecil */
+  --garis:#d8e0d0;
+  --tepi:#b4c3ac;
+  --judul:"Gabarito","Trebuchet MS",sans-serif;
+  --isi:"Instrument Sans","Segoe UI",system-ui,sans-serif;
+  --bs-body-font-family:var(--isi);
+  --bs-body-color:var(--tinta);
+  --bs-body-bg:#fff;
+  --bs-body-line-height:1.6;
+  --bs-link-color-rgb:23,51,31;
+  --bs-link-hover-color-rgb:160,63,28;
+}
+@view-transition{navigation:auto}
+html{scroll-padding-top:88px}
+body{margin:0;overflow-x:clip;-webkit-font-smoothing:antialiased}
+img,video{max-width:100%}
+h1,h2,h3,.judul{font-family:var(--judul);font-weight:700;letter-spacing:-.015em;line-height:1.05;text-wrap:balance}
+p{text-wrap:pretty}
+:focus-visible{outline:3px solid var(--madu);outline-offset:3px;border-radius:6px}
+
+.merek{display:inline-flex;align-items:center;gap:.55rem;font:700 1.45rem/1 var(--judul);letter-spacing:-.02em;color:var(--kulit);white-space:nowrap;text-decoration:none}
+.merek img{width:1.8rem;height:1.8rem;flex:none}
+
+.btn{--bs-btn-font-weight:600;--bs-btn-border-radius:.6rem;--bs-btn-padding-x:1.25rem;--bs-btn-padding-y:.7rem;min-height:48px;display:inline-flex;align-items:center;justify-content:center;gap:.55rem;text-align:center}
+.btn svg{width:1.1em;height:1.1em;flex:none}
+.btn-utama{--bs-btn-bg:var(--madu);--bs-btn-color:var(--tinta);--bs-btn-border-color:var(--madu);--bs-btn-hover-bg:#f7bd68;--bs-btn-hover-color:var(--tinta);--bs-btn-hover-border-color:#f7bd68;--bs-btn-active-bg:#d8963a;--bs-btn-active-color:var(--tinta);--bs-btn-active-border-color:#d8963a}
+.btn-tinta{--bs-btn-bg:var(--tinta);--bs-btn-color:#fff;--bs-btn-border-color:var(--tinta);--bs-btn-hover-bg:var(--tinta-3);--bs-btn-hover-color:#fff;--bs-btn-hover-border-color:var(--tinta-3);--bs-btn-active-bg:#0e2414;--bs-btn-active-color:#fff}
+.btn-garis{--bs-btn-color:currentColor;--bs-btn-border-color:currentColor;--bs-btn-hover-bg:var(--tinta);--bs-btn-hover-color:#fff;--bs-btn-hover-border-color:var(--tinta);--bs-btn-active-bg:var(--tinta);--bs-btn-active-color:#fff}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}

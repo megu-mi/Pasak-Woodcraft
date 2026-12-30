@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Pasak Woodcraft, pasar karya tukang kayu</title>
+<meta name="description" content="Etalase karya tukang kayu: rak charger, talenan, mangkuk, bangku, meja, lampu, jam, dan pesanan khusus sesuai ukuran Anda.">
+<meta name="theme-color" content="#c7d1b6">
+<meta property="og:title" content="Pasak Woodcraft, pasar karya tukang kayu">
+<meta property="og:description" content="Karya tukang kayu, langsung dari bengkelnya.">
+<meta property="og:image" content="assets/img/pratinjau.jpg">
+<link rel="icon" href="assets/img/ikon.svg" type="image/svg+xml">
+<link rel="preload" as="font" type="font/woff2" href="assets/font/gabarito-latin-wght-normal.woff2" crossorigin>
+<link rel="stylesheet" href="vendor/bootstrap/bootstrap.min.css">
+<link rel="stylesheet" href="css/dasar.css">
+<link rel="stylesheet" href="css/market.css">
+</head>
+<body>
+<a class="visually-hidden-focusable lewati" href="#etalase">Langsung ke etalase karya</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-keranjang" viewBox="0 0 16 16"><path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l1.313 7h8.17l1.313-7zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/></symbol>
+  <symbol id="i-cari" viewBox="0 0 16 16"><path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001q.044.06.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1 1 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0"/></symbol>
+  <symbol id="i-tambah" viewBox="0 0 16 16"><path d="M8 2.5a.75.75 0 0 1 .75.75v4h4a.75.75 0 0 1 0 1.5h-4v4a.75.75 0 0 1-1.5 0v-4h-4a.75.75 0 0 1 0-1.5h4v-4A.75.75 0 0 1 8 2.5"/></symbol>
+  <symbol id="i-kurang" viewBox="0 0 16 16"><path d="M2.5 8a.75.75 0 0 1 .75-.75h9.5a.75.75 0 0 1 0 1.5h-9.5A.75.75 0 0 1 2.5 8"/></symbol>
+  <symbol id="i-putar" viewBox="0 0 16 16"><path d="m11.596 8.697-6.363 3.692c-.54.313-1.233-.066-1.233-.697V4.308c0-.63.692-1.01 1.233-.696l6.363 3.692a.802.802 0 0 1 0 1.393"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 16 16"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></symbol>
+  <symbol id="i-hapus" viewBox="0 0 16 16"><path d="M6.5 1h3a.5.5 0 0 1 .5.5v1H6v-1a.5.5 0 0 1 .5-.5M11 2.5v-1A1.5 1.5 0 0 0 9.5 0h-3A1.5 1.5 0 0 0 5 1.5v1H1.5a.5.5 0 0 0 0 1h.538l.853 10.66A2 2 0 0 0 4.885 16h6.23a2 2 0 0 0 1.994-1.84l.853-10.66h.538a.5.5 0 0 0 0-1zm1.958 1-.846 10.58a1 1 0 0 1-.997.92h-6.23a1 1 0 0 1-.997-.92L3.042 3.5z"/></symbol>
+</svg>
+
+<header class="kepala sticky-top">
+  <nav class="navbar navbar-expand-lg" aria-label="Navigasi utama">
+    <div class="container-xl">
+      <a class="merek" href="market.html"><img src="assets/img/ikon.svg" alt="" width="32" height="32"><span data-toko="nama">Pasak Woodcraft</span></a>
+      <button class="btn-keranjang order-lg-3 ms-auto ms-lg-3" type="button" data-bs-toggle="offcanvas" data-bs-target="#keranjang" aria-controls="keranjang" aria-label="Buka keranjang">
+        <svg fill="currentColor" aria-hidden="true"><use href="#i-keranjang"/></svg><span class="label">Keranjang</span><span class="jumlah" data-jumlah hidden>0</span>
+      </button>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Buka menu"><span class="garis"></span></button>
+      <div class="collapse navbar-collapse order-lg-2" id="menu">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#rak-charger">Rak charger</a></li>
+          <li class="nav-item"><a class="nav-link" href="#etalase">Etalase</a></li>
+          <li class="nav-item"><a class="nav-link" href="#pesan-khusus">Pesan khusus</a></li>
+          <li class="nav-item"><a class="nav-link" href="#cara-memesan">Cara memesan</a></li>
+          <li class="nav-item"><a class="nav-link" href="#perawatan">Perawatan</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main>
+<section class="ruang" aria-labelledby="judul-utama">
+  <div class="panggung" id="panggung">
+    <picture><source media="(max-width:599px)" srcset="assets/img/etalase-kecil.webp"><img src="assets/img/etalase.webp" width="2400" height="1350" alt="Ruangan berdinding hijau muda berisi karya kayu: rak charger, lampu, meja, bangku, jam, ambalan, talenan, kotak perkakas, dan mobil mainan" fetchpriority="high"></picture>
+  </div>
+  <div class="container-xl sapaan">
+    <h1 id="judul-utama">Karya tukang kayu, langsung dari bengkelnya.</h1>
+    <p>Selamat datang di ruang pamer kami. Sentuh titik oranye pada setiap karya untuk melihatnya lebih dekat.</p>
+    <div class="d-flex flex-wrap gap-2">
+      <a class="btn btn-tinta" href="#etalase">Lihat semua karya</a>
+      <a class="btn btn-garis" href="#pesan-khusus">Pesan ukuran khusus</a>
+    </div>
+  </div>
+</section>
+
+<section class="unggulan" id="rak-charger" aria-labelledby="judul-rak">
+  <div class="container-xl">
+    <div class="row g-4 g-lg-5 align-items-center">
+      <div class="col-lg-7 order-lg-2">
+        <div class="layar"><video id="video-rak" preload="none" playsinline poster="assets/img/video-sampul.webp" width="1280" height="720"><source src="assets/video/rak-charger-90-detik.mp4" type="video/mp4"></video>
+          <button type="button" class="putar" id="putar"><svg fill="currentColor" aria-hidden="true"><use href="#i-putar"/></svg>Putar kisahnya, 90 detik</button></div>
+      </div>
+      <div class="col-lg-5 order-lg-1">
+        <h2 id="judul-rak">Rak charger kayu</h2>
+        <p class="pembuka">Terbuat dari kayu pinus yang ringan dan berserat halus, rak ini memberi setiap charger tempatnya sendiri.</p>
+        <ul class="angka list-unstyled">
+          <li><strong>2</strong><span>papan kayu pinus</span></li>
+          <li><strong>6</strong><span>lubang untuk enam charger</span></li>
+          <li><strong>2</strong><span>ring kait untuk digantung</span></li>
+        </ul>
+        <div class="d-flex flex-wrap align-items-center gap-3">
+          <p class="mb-0"><span class="harga-besar d-block" id="harga-rak"></span><span class="ukuran-rak">Ukuran <span id="ukuran-rak"></span></span></p>
+          <button type="button" class="btn btn-utama" data-tambah="rak">Masukkan ke keranjang</button>
+        </div>
+        <a class="tautan-wa" id="tanya-rak" href="#" target="_blank" rel="noopener" data-perlu-wa hidden><svg fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg>Tanyakan rak ini melalui WhatsApp</a>
+      </div>
+    </div>
+    <div class="deret" id="deret-rak" aria-label="Foto rak charger"></div>
+  </div>
+</section>
+
+<section class="etalase" id="etalase" aria-labelledby="judul-etalase">
+  <div class="container-xl">
+    <h2 id="judul-etalase">Etalase karya</h2>
+    <div class="saring">
+      <div class="kategori" role="group" aria-label="Saring menurut kategori" id="kategori"></div>
+      <div class="cari"><svg fill="currentColor" aria-hidden="true"><use href="#i-cari"/></svg><input class="form-control" type="search" id="cari" placeholder="Cari karya atau jenis kayu" aria-label="Cari karya atau jenis kayu"></div>
+      <select class="form-select" id="urut" aria-label="Urutkan karya"><option value="">Urutan etalase</option><option value="murah">Harga terendah</option><option value="mahal">Harga tertinggi</option><option value="nama">Nama A sampai Z</option></select>
+    </div>
+    <div class="petak" id="petak"></div>
+    <div class="kosong" id="kosong" hidden><p>Belum ada karya yang cocok dengan pencarian tersebut. Barangkali kami dapat membuatkannya untuk Anda.</p><a class="btn btn-tinta" href="#pesan-khusus">Ajukan pesanan khusus</a></div>
+  </div>
+</section>
+
+<section class="khusus" id="pesan-khusus" aria-labelledby="judul-khusus">
+  <div class="container-xl">
+    <div class="row g-4 g-lg-5">
+      <div class="col-lg-4">
+        <h2 id="judul-khusus">Punya ukuran sendiri? Kami buatkan.</h2>
+        <p>Pilih kayunya, tuliskan ukurannya, lalu ceritakan kegunaannya. Rancangan dan harga akan kami bicarakan bersama Anda sebelum papan pertama dipotong.</p>
+      </div>
+      <form class="col-lg-8" id="form-khusus" novalidate>
+        <fieldset class="mb-4"><legend>Jenis kayu</legend><div class="papan" id="papan"></div></fieldset>
+        <div class="row g-3">
+          <div class="col-md-6"><label class="form-label" for="k-jenis">Karya yang diinginkan</label><input class="form-control" id="k-jenis" required placeholder="Misalnya rak charger delapan lubang"><div class="invalid-feedback">Tuliskan karya yang Anda inginkan.</div></div>
+          <div class="col-md-6"><span class="form-label d-block" id="l-ukuran">Ukuran dalam sentimeter</span>
+            <div class="ukuran" role="group" aria-labelledby="l-ukuran"><input class="form-control" id="k-p" inputmode="decimal" placeholder="Panjang" aria-label="Panjang"><span>×</span><input class="form-control" id="k-l" inputmode="decimal" placeholder="Lebar" aria-label="Lebar"><span>×</span><input class="form-control" id="k-t" inputmode="decimal" placeholder="Tinggi" aria-label="Tinggi"></div></div>
+          <div class="col-12"><label class="form-label" for="k-catatan">Catatan</label><textarea class="form-control" id="k-catatan" rows="3" placeholder="Ruangan, warna dinding, atau tenggat yang perlu kami ketahui"></textarea></div>
+          <div class="col-12"><button class="btn btn-tinta" type="submit" data-label-wa="Kirim melalui WhatsApp">Salin permintaan</button></div>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="cara" id="cara-memesan" aria-labelledby="judul-cara">
+  <div class="container-xl">
+    <h2 id="judul-cara">Dari etalase ke rumah Anda</h2>
+    <ol class="langkah list-unstyled">
+      <li><h3>Pilih karya</h3><p>Masukkan karya ke keranjang atau ajukan ukuran khusus.</p></li>
+      <li><h3>Isi alamat dan kirim</h3><p>Tuliskan penerima, nomor HP, dan alamat lengkap. Pesanan tersusun otomatis untuk dikirim melalui WhatsApp.</p></li>
+      <li><h3>Sepakati rinciannya</h3><p>Kami memastikan ketersediaan, ongkos kirim, dan cara pembayaran.</p></li>
+      <li><h3>Terima karyanya</h3><p>Karya dikerjakan, dikemas, lalu dikirim ke alamat Anda.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="rawat" id="perawatan" aria-labelledby="judul-rawat">
+  <div class="container-xl">
+    <div class="row g-4 g-lg-5">
+      <div class="col-lg-4"><h2 id="judul-rawat">Merawat kayu itu sederhana</h2><p class="mb-0">Kayu menyukai permukaan yang kering, udara yang mengalir, dan sedikit minyak dari waktu ke waktu.</p><a class="btn btn-tinta mt-4" id="tanya-rawat" href="#" target="_blank" rel="noopener" data-perlu-wa hidden><svg fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg>Konsultasikan dengan bengkel</a></div>
+      <div class="col-lg-8">
+        <div class="accordion accordion-flush" id="tanya">
+          <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#t1" aria-expanded="true" aria-controls="t1">Bagaimana cara memasang rak charger?</button></h3><div id="t1" class="accordion-collapse collapse show" data-bs-parent="#tanya"><div class="accordion-body">Pasang dua sekrup atau paku dinding yang sejajar dengan jarak sesuai kedua ring kait, kemudian gantungkan rak. Letakkan kepala charger di atas papan dan turunkan kabelnya melalui celah di depan lubang.</div></div></div>
+          <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#t2" aria-expanded="false" aria-controls="t2">Bagaimana cara membersihkannya?</button></h3><div id="t2" class="accordion-collapse collapse" data-bs-parent="#tanya"><div class="accordion-body">Lap dengan kain lembap yang telah diperas, lalu segera keringkan. Hindari merendam kayu, memasukkannya ke mesin pencuci piring, atau menjemurnya langsung di bawah terik matahari karena papan dapat melengkung dan retak.</div></div></div>
+          <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#t3" aria-expanded="false" aria-controls="t3">Kapan kayu perlu diminyaki?</button></h3><div id="t3" class="accordion-collapse collapse" data-bs-parent="#tanya"><div class="accordion-body">Ketika permukaannya mulai tampak kusam atau terasa kering. Gunakan minyak mineral aman pangan untuk talenan dan mangkuk, oleskan tipis searah serat, diamkan semalam, lalu seka sisanya.</div></div></div>
+          <div class="accordion-item"><h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#t4" aria-expanded="false" aria-controls="t4">Apakah seratnya akan sama persis dengan gambar?</button></h3><div id="t4" class="accordion-collapse collapse" data-bs-parent="#tanya"><div class="accordion-body">Tidak. Setiap batang pohon tumbuh dengan caranya sendiri sehingga warna, alur, dan mata kayu pada karya Anda akan berbeda dari gambar. Gambar di etalase merupakan visualisasi 3D sebagai acuan bentuk.</div></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="kaki-situs">
+  <div class="container-xl">
+    <div class="d-flex flex-wrap justify-content-between align-items-end gap-4">
+      <div><a class="merek besar" href="#judul-utama"><img src="assets/img/ikon.svg" alt="" width="32" height="32"><span data-toko="nama">Pasak Woodcraft</span></a><p class="mb-0 mt-3" data-toko="keterangan">Pasar karya tukang kayu</p></div>
+      <ul class="list-unstyled d-flex flex-wrap mb-0"><li><a href="#etalase">Etalase</a></li><li><a href="#pesan-khusus">Pesan khusus</a></li><li><a href="#perawatan">Perawatan</a></li><li data-perlu-wa hidden><a id="tanya-kaki" href="#" target="_blank" rel="noopener">Konsultasi WhatsApp</a></li><li><a href="index.html">Halaman ucapan</a></li></ul>
+    </div>
+  </div>
+</footer>
+
+<!-- Rincian karya -->
+<div class="modal fade" id="rincian" tabindex="-1" aria-labelledby="r-nama" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered modal-fullscreen-md-down"><div class="modal-content">
+    <button type="button" class="btn-close tutup" data-bs-dismiss="modal" aria-label="Tutup"></button>
+    <div class="row g-0">
+      <div class="col-md-6"><img id="r-gambar" alt="" width="1000" height="1000"><div class="keping" id="r-keping"></div></div>
+      <div class="col-md-6 uraian">
+        <p class="redup mb-1" id="r-kategori"></p><h2 id="r-nama"></h2><p class="harga-besar" id="r-harga"></p>
+        <p id="r-uraian"></p><dl id="r-rincian"></dl>
+        <div class="d-flex flex-wrap gap-2"><div class="hitung"><button type="button" id="r-min" aria-label="Kurangi jumlah"><svg fill="currentColor"><use href="#i-kurang"/></svg></button><output id="r-jumlah">1</output><button type="button" id="r-plus" aria-label="Tambah jumlah"><svg fill="currentColor"><use href="#i-tambah"/></svg></button></div>
+          <button type="button" class="btn btn-utama flex-grow-1" id="r-tambah">Masukkan ke keranjang</button></div>
+        <a class="btn btn-garis mt-2" id="r-tanya" href="#" target="_blank" rel="noopener" data-perlu-wa hidden><svg fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg>Tanyakan karya ini melalui WhatsApp</a>
+      </div>
+    </div>
+  </div></div>
+</div>
+
+<!-- Keranjang: langkah 1 berisi karya, langkah 2 berisi data pengiriman -->
+<aside class="offcanvas offcanvas-end" tabindex="-1" id="keranjang" aria-labelledby="judul-keranjang">
+  <div class="offcanvas-header"><h2 class="offcanvas-title" id="judul-keranjang">Keranjang</h2><button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Tutup keranjang"></button></div>
+  <div class="offcanvas-body" id="badan-keranjang">
+    <div id="isi-keranjang"></div>
+    <form id="form-kirim" novalidate hidden>
+      <p class="redup">Lengkapi alamat agar kurir mudah menemukan dan menghubungi Anda. Data ini hanya dikirimkan kepada bengkel melalui WhatsApp.</p>
+      <div class="row g-3">
+      <div class="col-12"><label class="form-label" for="p-nama">Nama penerima</label><input class="form-control" id="p-nama" name="nama" required autocomplete="name" aria-describedby="p-nama-galat"><div class="invalid-feedback" id="p-nama-galat">Tuliskan nama penerima paket.</div></div>
+      <div class="col-12"><label class="form-label" for="p-hp">Nomor HP yang dapat dihubungi</label><input class="form-control" id="p-hp" name="hp" type="tel" required inputmode="tel" autocomplete="tel" placeholder="0812 3456 7890" aria-describedby="p-hp-galat"><div class="invalid-feedback" id="p-hp-galat">Tuliskan nomor HP yang diawali 08 atau +62, terdiri atas 10 sampai 13 angka.</div></div>
+      <div class="col-12"><label class="form-label" for="p-alamat">Alamat lengkap</label><textarea class="form-control" id="p-alamat" name="alamat" rows="3" required autocomplete="street-address" placeholder="Nama jalan, nomor rumah, RT/RW, dan nama perumahan atau gedung" aria-describedby="p-alamat-galat"></textarea><div class="invalid-feedback" id="p-alamat-galat">Tuliskan nama jalan, nomor rumah, serta RT/RW.</div></div>
+      <div class="col-6"><label class="form-label" for="p-kelurahan">Kelurahan atau desa</label><input class="form-control" id="p-kelurahan" name="kelurahan" required autocomplete="address-level4" aria-describedby="p-kelurahan-galat"><div class="invalid-feedback" id="p-kelurahan-galat">Tuliskan kelurahan atau desa.</div></div>
+      <div class="col-6"><label class="form-label" for="p-kecamatan">Kecamatan</label><input class="form-control" id="p-kecamatan" name="kecamatan" required autocomplete="address-level3" aria-describedby="p-kecamatan-galat"><div class="invalid-feedback" id="p-kecamatan-galat">Tuliskan kecamatan.</div></div>
+      <div class="col-6"><label class="form-label" for="p-kota">Kota atau kabupaten</label><input class="form-control" id="p-kota" name="kota" required autocomplete="address-level2" aria-describedby="p-kota-galat"><div class="invalid-feedback" id="p-kota-galat">Tuliskan kota atau kabupaten.</div></div>
+      <div class="col-6"><label class="form-label" for="p-provinsi">Provinsi</label><input class="form-control" id="p-provinsi" name="provinsi" required list="daftar-provinsi" autocomplete="address-level1" aria-describedby="p-provinsi-galat"><div class="invalid-feedback" id="p-provinsi-galat">Tuliskan provinsi.</div></div>
+      <div class="col-6"><label class="form-label" for="p-pos">Kode pos <span class="opsional">(opsional)</span></label><input class="form-control" id="p-pos" name="pos" inputmode="numeric" maxlength="5" autocomplete="postal-code" aria-describedby="p-pos-galat"><div class="invalid-feedback" id="p-pos-galat">Kode pos terdiri atas lima angka.</div></div>
+      <div class="col-12"><label class="form-label" for="p-patokan">Patokan untuk kurir <span class="opsional">(opsional)</span></label><input class="form-control" id="p-patokan" name="patokan" autocomplete="off" placeholder="Misalnya rumah berpagar hijau di seberang masjid"></div>
+      </div>
+      <datalist id="daftar-provinsi"><option value="Aceh"><option value="Bali"><option value="Banten"><option value="Bengkulu"><option value="DI Yogyakarta"><option value="DKI Jakarta"><option value="Gorontalo"><option value="Jambi"><option value="Jawa Barat"><option value="Jawa Tengah"><option value="Jawa Timur"><option value="Kalimantan Barat"><option value="Kalimantan Selatan"><option value="Kalimantan Tengah"><option value="Kalimantan Timur"><option value="Kalimantan Utara"><option value="Kepulauan Bangka Belitung"><option value="Kepulauan Riau"><option value="Lampung"><option value="Maluku"><option value="Maluku Utara"><option value="Nusa Tenggara Barat"><option value="Nusa Tenggara Timur"><option value="Papua"><option value="Papua Barat"><option value="Papua Barat Daya"><option value="Papua Pegunungan"><option value="Papua Selatan"><option value="Papua Tengah"><option value="Riau"><option value="Sulawesi Barat"><option value="Sulawesi Selatan"><option value="Sulawesi Tengah"><option value="Sulawesi Tenggara"><option value="Sulawesi Utara"><option value="Sumatera Barat"><option value="Sumatera Selatan"><option value="Sumatera Utara"></datalist>
+    </form>
+  </div>
+  <div class="kaki-keranjang" id="kaki-keranjang" hidden>
+    <p class="d-flex justify-content-between align-items-baseline mb-1"><span>Jumlah sementara</span><strong class="harga-besar" id="total"></strong></p>
+    <p class="redup kecil">Belum termasuk ongkos kirim.</p>
+    <button type="button" class="btn btn-utama w-100" id="lanjut">Isi data pengiriman</button>
+    <div class="aksi-kirim" id="aksi-kirim" hidden><button type="button" class="btn btn-garis" id="kembali">Kembali</button><button type="submit" form="form-kirim" class="btn btn-utama flex-grow-1" id="kirim" data-label-wa="Pesan melalui WhatsApp">Salin rincian pesanan</button></div>
+  </div>
+</aside>
+
+<!-- Konsultasi melalui WhatsApp: topik diisi oleh js/market.js -->
+<div class="dropup konsultasi" id="konsultasi" data-perlu-wa hidden>
+  <button type="button" class="btn btn-wa" data-bs-toggle="dropdown" data-bs-offset="0,12" aria-expanded="false" aria-label="Konsultasi melalui WhatsApp"><svg fill="currentColor" aria-hidden="true"><use href="#i-wa"/></svg><span>Konsultasi</span></button>
+  <div class="dropdown-menu dropdown-menu-end" aria-labelledby="judul-konsultasi"><h2 id="judul-konsultasi">Ada yang ingin ditanyakan?</h2><p class="redup">Pilih satu topik untuk membuka percakapan WhatsApp dengan bengkel.</p><div id="topik"></div></div>
+</div>
+
+<div class="toast-container position-fixed bottom-0 start-50 translate-middle-x p-3"><div class="toast align-items-center border-0" id="kabar" role="status" aria-live="polite" data-bs-delay="3200"><div class="d-flex"><div class="toast-body"></div><button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Tutup"></button></div></div></div>
+
+<script src="vendor/bootstrap/bootstrap.bundle.min.js"></script>
+<script src="js/konfigurasi.js"></script>
+<script src="js/produk.js"></script>
+<script src="js/market.js"></script>
+</body>
+</html>
